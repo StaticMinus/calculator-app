@@ -1,0 +1,16 @@
+{
+  "name": "modern-calculator",
+  "version": "1.0.0",
+  "description": "A beautiful, modern calculator built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Calculator built successfully'"
+  },
+  "keywords": [
+    "calculator",
+    "web-app",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
